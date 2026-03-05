@@ -1,0 +1,39 @@
+﻿{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Yosef Elsead",
+  "jobTitle": "Software Engineer | Web & Application Developer | AI & Cybersecurity Enthusiast",
+  "email": "mailto:elseadyosef56@gmail.com",
+  "telephone": "+218915166502",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Tripoli",
+    "addressCountry": "Libya"
+  },
+  "url": "https://yosefelsead.dev",
+  "sameAs": [
+    "https://wa.me/218915166502",
+    "https://mail.google.com/mail/?view=cm&to=elseadyosef56@gmail.com"
+  ],
+  "knowsAbout": [
+    "Secure Web Engineering",
+    "Custom Software Development",
+    "UI/UX Design",
+    "AI Workflow Integration",
+    "Cybersecurity Architecture"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Professional Services",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Professional Website Design" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Software Development" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web & Application UI/UX Design" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "QR Code Generation Systems" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business Card Design" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Clinic Management Systems" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "POS (Cashier) Systems" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Digital Business Solutions" } }
+    ]
+  }
+}

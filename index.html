@@ -1,0 +1,512 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yosef Elsead is a Software Engineer in Tripoli, Libya specializing in secure web and application development, AI workflows, cybersecurity-first systems, and high-performance digital products.">
+  <meta name="keywords" content="Yosef Elsead, Software Engineer, Web Developer, Application Developer, AI, Cybersecurity, Tripoli, Libya, Portfolio">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#05070d">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yosef Elsead | Software Engineer Portfolio">
+  <meta property="og:description" content="Secure, scalable, and intelligent digital systems built with enterprise-grade quality.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://yosefelsead.dev">
+  <meta property="og:image" content="assets/og-cover.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Yosef Elsead | Software Engineer Portfolio">
+  <meta name="twitter:description" content="Web and application engineering with AI and cybersecurity focus.">
+  <meta name="twitter:image" content="assets/og-cover.svg">
+  <title>Yosef Elsead | Futuristic Portfolio</title>
+  <link rel="canonical" href="https://yosefelsead.dev">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json" src="assets/schema.jsonld"></script>
+  <script src="vendor/qrcode.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="enhancements.js" defer></script>
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+  <canvas id="neuralCanvas" class="neural-canvas" width="1920" height="1080" aria-hidden="true"></canvas>
+  <div id="particleLayer" class="particle-layer" aria-hidden="true"></div>
+  <div class="noise-layer" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <header class="site-header glass">
+    <a class="brand" href="#home" aria-label="Yosef Elsead home">YE<span>.LAB</span></a>
+    <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    <nav id="siteNav" class="site-nav" aria-label="Main navigation">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#assistant" data-i18n="nav.assistant">AI Assistant</a>
+      <a href="#advanced" data-i18n="nav.features">Features</a>
+      <a href="#metrics" data-i18n="nav.metrics">Metrics</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+      <button id="languageToggle" class="lang-toggle mono" type="button" aria-label="Toggle language">AR</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="section hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow mono">Tripoli, Libya | Secure Systems Engineering</p>
+        <h1>Yosef Elsead</h1>
+        <p class="hero-title">Software Engineer | Web &amp; Application Developer | AI &amp; Cybersecurity Enthusiast</p>
+        <p class="typing-line mono"><span id="typingText"></span><span class="typing-caret" aria-hidden="true"></span></p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#services">View Services</a>
+          <a class="secondary-btn" href="https://wa.me/218915166502" target="_blank" rel="noopener noreferrer">Hire Me</a>
+          <a class="ghost-btn" href="assets/Yosef-Elsead-CV.pdf" download>Download CV</a>
+        </div>
+        <div class="hero-contact glass">
+          <a href="https://mail.google.com/mail/?view=cm&amp;to=elseadyosef56@gmail.com" target="_blank" rel="noopener noreferrer">Email via Gmail Compose</a>
+          <a href="https://wa.me/218915166502" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="hero-panel glass reveal" aria-label="Profile quick stats">
+        <h2 class="mono">Engineering Profile</h2>
+        <ul>
+          <li><span>Focus:</span> Secure Full-Stack Architectures</li>
+          <li><span>Delivery:</span> High-Performance Web Applications</li>
+          <li><span>Domain:</span> AI-Driven Automation &amp; Cybersecurity</li>
+          <li><span>Deployment:</span> GitHub Pages / Netlify Ready</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow mono">About</p>
+        <h2>Engineering Secure, Scalable Digital Systems</h2>
+      </div>
+      <div class="about-grid">
+        <article class="glass about-copy">
+          <p>
+            I am Yosef Elsead, a Software Engineer and Web &amp; Application Developer focused on building secure, scalable,
+            and intelligent digital products. My work combines modern web engineering, clean UX architecture, and practical
+            cybersecurity principles to deliver systems that are fast, resilient, and production-ready.
+          </p>
+          <p>
+            I design and implement enterprise-grade solutions with a strict emphasis on maintainability, performance,
+            and user trust, from polished frontend experiences to deeply structured application workflows.
+          </p>
+        </article>
+        <div class="about-metrics">
+          <article class="glass metric-card">
+            <h3>95+</h3>
+            <p>Lighthouse Target</p>
+          </article>
+          <article class="glass metric-card">
+            <h3>Static</h3>
+            <p>Secure Frontend Architecture</p>
+          </article>
+          <article class="glass metric-card">
+            <h3>Zero Backend</h3>
+            <p>Deployment Simplicity</p>
+          </article>
+          <article class="glass metric-card">
+            <h3>Responsive</h3>
+            <p>Mobile-First Delivery</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal" aria-labelledby="skillsTitle">
+      <div class="section-heading section-heading-animated">
+        <p class="eyebrow mono" data-i18n="skills.eyebrow">Technical Skills</p>
+        <h2 id="skillsTitle" data-i18n="skills.title">Performance-Driven Engineering Stack</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="glass skill-card">
+          <h3 data-i18n="skills.languages">Programming Languages</h3>
+          <div class="skill-bar" data-progress="94">
+            <div class="skill-meta"><span>JavaScript</span><strong>94%</strong></div>
+            <div class="skill-track"><span class="skill-fill"></span></div>
+          </div>
+          <div class="skill-bar" data-progress="88">
+            <div class="skill-meta"><span>TypeScript</span><strong>88%</strong></div>
+            <div class="skill-track"><span class="skill-fill"></span></div>
+          </div>
+          <div class="skill-bar" data-progress="82">
+            <div class="skill-meta"><span>Python</span><strong>82%</strong></div>
+            <div class="skill-track"><span class="skill-fill"></span></div>
+          </div>
+        </article>
+        <article class="glass skill-card">
+          <h3 data-i18n="skills.tools">Tools &amp; Technologies</h3>
+          <div class="skill-bar" data-progress="96">
+            <div class="skill-meta"><span>HTML / CSS</span><strong>96%</strong></div>
+            <div class="skill-track"><span class="skill-fill"></span></div>
+          </div>
+          <div class="skill-bar" data-progress="91">
+            <div class="skill-meta"><span>Git / GitHub</span><strong>91%</strong></div>
+            <div class="skill-track"><span class="skill-fill"></span></div>
+          </div>
+          <div class="skill-bar" data-progress="89">
+            <div class="skill-meta"><span>Figma / UX Systems</span><strong>89%</strong></div>
+            <div class="skill-track"><span class="skill-fill"></span></div>
+          </div>
+        </article>
+        <article class="glass skill-card">
+          <h3 data-i18n="skills.specializations">Specializations</h3>
+          <div class="skill-bar" data-progress="93">
+            <div class="skill-meta"><span data-i18n="skills.secureWeb">Secure Web Engineering</span><strong>93%</strong></div>
+            <div class="skill-track"><span class="skill-fill"></span></div>
+          </div>
+          <div class="skill-bar" data-progress="90">
+            <div class="skill-meta"><span data-i18n="skills.aiWorkflows">AI Workflow Integration</span><strong>90%</strong></div>
+            <div class="skill-track"><span class="skill-fill"></span></div>
+          </div>
+          <div class="skill-bar" data-progress="92">
+            <div class="skill-meta"><span data-i18n="skills.cyber">Cybersecurity-First Architecture</span><strong>92%</strong></div>
+            <div class="skill-track"><span class="skill-fill"></span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="section-heading reveal">
+        <p class="eyebrow mono">Professional Services</p>
+        <h2>Luxury Interactive Service Stack</h2>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card glass reveal" data-service="website-design">
+          <div class="service-head">
+            <span class="service-icon" aria-hidden="true">▣</span>
+            <h3>Professional Website Design</h3>
+          </div>
+          <p>Premium responsive websites engineered for speed, trust, and conversion.</p>
+          <button class="service-toggle mono" aria-expanded="false" aria-controls="service-details-1">View technical scope</button>
+          <div id="service-details-1" class="service-details" hidden>
+            Semantic HTML architecture, high-performance CSS systems, accessibility-first UI, and conversion-focused structure.
+          </div>
+          <a class="order-btn" href="https://wa.me/218915166502?text=مرحباً%20يوسف،%20أرغب%20في%20طلب%20خدمة%20تصميم%20موقع%20احترافي.%20هل%20يمكننا%20مناقشة%20التفاصيل؟" target="_blank" rel="noopener noreferrer">اطلب الآن</a>
+        </article>
+
+        <article class="service-card glass reveal" data-service="software-dev">
+          <div class="service-head">
+            <span class="service-icon" aria-hidden="true">◧</span>
+            <h3>Custom Software Development</h3>
+          </div>
+          <p>Tailored software systems for operations, process automation, and digital transformation.</p>
+          <button class="service-toggle mono" aria-expanded="false" aria-controls="service-details-2">View technical scope</button>
+          <div id="service-details-2" class="service-details" hidden>
+            Domain modeling, modular JavaScript architecture, secure workflow logic, and scalable feature design.
+          </div>
+          <a class="order-btn" href="https://wa.me/218915166502?text=مرحباً%20يوسف،%20أحتاج%20إلى%20تطوير%20برنامج%20مخصص%20لعملي.%20أرغب%20بمناقشة%20المتطلبات%20التقنية." target="_blank" rel="noopener noreferrer">اطلب الآن</a>
+        </article>
+
+        <article class="service-card glass reveal" data-service="uiux">
+          <div class="service-head">
+            <span class="service-icon" aria-hidden="true">◩</span>
+            <h3>Web &amp; Application UI/UX Design</h3>
+          </div>
+          <p>High-end user interface and experience systems for web and mobile products.</p>
+          <button class="service-toggle mono" aria-expanded="false" aria-controls="service-details-3">View technical scope</button>
+          <div id="service-details-3" class="service-details" hidden>
+            UX flow mapping, component hierarchy, interaction states, and visual systems optimized for enterprise usability.
+          </div>
+          <a class="order-btn" href="https://wa.me/218915166502?text=مرحباً%20يوسف،%20أرغب%20في%20تصميم%20واجهة%20تطبيق%20أو%20موقع%20بشكل%20احترافي.%20هل%20يمكننا%20البدء؟" target="_blank" rel="noopener noreferrer">اطلب الآن</a>
+        </article>
+
+        <article class="service-card glass reveal" data-service="qr-systems">
+          <div class="service-head">
+            <span class="service-icon" aria-hidden="true">◫</span>
+            <h3>QR Code Generation Systems</h3>
+          </div>
+          <p>Client-facing and operational QR workflows for products, events, and secure access flows.</p>
+          <button class="service-toggle mono" aria-expanded="false" aria-controls="service-details-4">View technical scope</button>
+          <div id="service-details-4" class="service-details" hidden>
+            Dynamic code generation interfaces, controlled encoding logic, and traceable operational integration.
+          </div>
+          <a class="order-btn" href="https://wa.me/218915166502?text=مرحباً%20يوسف،%20أرغب%20في%20إنشاء%20نظام%20QR%20Code%20لاستخدامه%20في%20مشروعي." target="_blank" rel="noopener noreferrer">اطلب الآن</a>
+        </article>
+
+        <article class="service-card glass reveal" data-service="business-card">
+          <div class="service-head">
+            <span class="service-icon" aria-hidden="true">◪</span>
+            <h3>Business Card Design</h3>
+          </div>
+          <p>Elegant brand identity cards with modern visual direction and production-ready formatting.</p>
+          <button class="service-toggle mono" aria-expanded="false" aria-controls="service-details-5">View technical scope</button>
+          <div id="service-details-5" class="service-details" hidden>
+            Typography-led composition, print-safe layouts, and high-clarity brand communication assets.
+          </div>
+          <a class="order-btn" href="https://wa.me/218915166502?text=مرحباً%20يوسف،%20أحتاج%20إلى%20تصميم%20كروت%20عمل%20احترافية%20لمشروعي." target="_blank" rel="noopener noreferrer">اطلب الآن</a>
+        </article>
+
+        <article class="service-card glass reveal" data-service="clinic-systems">
+          <div class="service-head">
+            <span class="service-icon" aria-hidden="true">◬</span>
+            <h3>Clinic Management Systems</h3>
+          </div>
+          <p>Digital clinic workflows covering appointments, patient records, and operational efficiency.</p>
+          <button class="service-toggle mono" aria-expanded="false" aria-controls="service-details-6">View technical scope</button>
+          <div id="service-details-6" class="service-details" hidden>
+            Structured healthcare interfaces, role-based process logic, and reliable daily operations tooling.
+          </div>
+          <a class="order-btn" href="https://wa.me/218915166502?text=مرحباً%20يوسف،%20أرغب%20في%20إنشاء%20منظومة%20إدارة%20عيادة%20طبية.%20هل%20يمكننا%20مناقشة%20الخيارات؟" target="_blank" rel="noopener noreferrer">اطلب الآن</a>
+        </article>
+
+        <article class="service-card glass reveal" data-service="pos-systems">
+          <div class="service-head">
+            <span class="service-icon" aria-hidden="true">◭</span>
+            <h3>POS (Cashier) Systems</h3>
+          </div>
+          <p>Robust cashier solutions for sales, inventory visibility, and transaction tracking.</p>
+          <button class="service-toggle mono" aria-expanded="false" aria-controls="service-details-7">View technical scope</button>
+          <div id="service-details-7" class="service-details" hidden>
+            Fast checkout UX, stock synchronization, and reporting-focused dashboards for business control.
+          </div>
+          <a class="order-btn" href="https://wa.me/218915166502?text=مرحباً%20يوسف،%20أحتاج%20إلى%20نظام%20كاشير%20احترافي%20لإدارة%20المبيعات%20والمخزون." target="_blank" rel="noopener noreferrer">اطلب الآن</a>
+        </article>
+
+        <article class="service-card glass reveal" data-service="digital-solutions">
+          <div class="service-head">
+            <span class="service-icon" aria-hidden="true">◮</span>
+            <h3>Custom Digital Business Solutions</h3>
+          </div>
+          <p>End-to-end transformation of business ideas into engineered digital products.</p>
+          <button class="service-toggle mono" aria-expanded="false" aria-controls="service-details-8">View technical scope</button>
+          <div id="service-details-8" class="service-details" hidden>
+            Product discovery, roadmap architecture, implementation planning, and quality-driven delivery.
+          </div>
+          <a class="order-btn" href="https://wa.me/218915166502?text=مرحباً%20يوسف،%20لدي%20فكرة%20مشروع%20رقمي%20وأرغب%20في%20تحويلها%20إلى%20حل%20احترافي.%20هل%20يمكننا%20التعاون؟" target="_blank" rel="noopener noreferrer">اطلب الآن</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="metrics" class="section reveal" aria-labelledby="metricsTitle">
+      <div class="section-heading section-heading-animated">
+        <p class="eyebrow mono" data-i18n="metrics.eyebrow">Impact Metrics</p>
+        <h2 id="metricsTitle" data-i18n="metrics.title">Measured Delivery Outcomes</h2>
+      </div>
+      <div class="stats-grid">
+        <article class="glass stat-card">
+          <h3 class="counter" data-target="120" data-suffix="+">0</h3>
+          <p data-i18n="metrics.projects">Projects Delivered</p>
+        </article>
+        <article class="glass stat-card">
+          <h3 class="counter" data-target="96" data-suffix="+">0</h3>
+          <p data-i18n="metrics.performance">Performance Optimized Systems</p>
+        </article>
+        <article class="glass stat-card">
+          <h3 class="counter" data-target="85" data-suffix="+">0</h3>
+          <p data-i18n="metrics.secure">Secure Architectures</p>
+        </article>
+        <article class="glass stat-card">
+          <h3 class="counter" data-target="99" data-suffix="%">0</h3>
+          <p data-i18n="metrics.satisfaction">Client Satisfaction (%)</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="interface" class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow mono">Dual Mode Interface</p>
+        <h2>Luxury Experience + Hidden Cyber Terminal</h2>
+      </div>
+      <article class="glass mode-card">
+        <p>
+          This portfolio runs in Luxury Mode by default. Switch to Cyber Terminal Mode for a command-driven profile interface.
+        </p>
+        <div class="mode-actions">
+          <button id="openTerminal" class="secondary-btn" type="button">Enter Cyber Terminal</button>
+          <p class="mono mode-hint">Hidden shortcut: Ctrl + Shift + Y</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="assistant" class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow mono">AI Assistant</p>
+        <h2>Local JSON Intelligence Layer</h2>
+      </div>
+      <div class="assistant-grid">
+        <article class="glass assistant-chat">
+          <button id="loadAssistant" class="primary-btn" type="button">Initialize Assistant</button>
+          <div id="assistantLog" class="assistant-log" aria-live="polite"></div>
+          <form id="assistantForm" class="assistant-form" autocomplete="off">
+            <input id="assistantInput" type="text" name="assistant-query" placeholder="Ask about services or skills..." maxlength="160" disabled>
+            <button id="assistantSend" type="submit" disabled>Send</button>
+          </form>
+          <p class="assistant-note mono">Local only. No external APIs. Scoped to Yosef profile data.</p>
+        </article>
+        <article class="glass assistant-info">
+          <h3>Supported topics</h3>
+          <ul>
+            <li>Skills and technical strengths</li>
+            <li>Service offerings and use-cases</li>
+            <li>Project collaboration and contact flow</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="advanced" class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow mono">Advanced Features</p>
+        <h2>Interactive Enterprise Showcase</h2>
+      </div>
+      <div class="advanced-grid">
+        <article class="feature-card glass">
+          <h3>Dynamic QR Code Generator</h3>
+          <p class="feature-text">Generate a client-side scannable visual code for links, pages, or service references.</p>
+          <div class="qr-controls">
+            <input id="qrInput" type="url" value="https://wa.me/218915166502" aria-label="QR content">
+            <button id="generateQr" type="button">Generate</button>
+            <button class="copy-btn" type="button" data-copy-target="qrInput">Copy</button>
+          </div>
+          <canvas id="qrCanvas" width="240" height="240" aria-label="Generated QR code"></canvas>
+        </article>
+
+        <article class="feature-card glass">
+          <h3>Animated Skill Radar Chart</h3>
+          <p class="feature-text">Real-time visualization of engineering capabilities across core technical domains.</p>
+          <canvas id="radarChart" width="360" height="320" aria-label="Skill radar chart"></canvas>
+          <div class="radar-legend mono">
+            <span>Security</span>
+            <span>Web Engineering</span>
+            <span>App Development</span>
+            <span>AI Workflows</span>
+            <span>UI/UX Systems</span>
+            <span>Scalability</span>
+          </div>
+        </article>
+
+        <article class="feature-card glass">
+          <h3>Security Status Panel</h3>
+          <p class="feature-text">Runtime frontend integrity checks and deployment hardening visibility.</p>
+          <div class="security-grid mono">
+            <div class="status-row"><span>HTTPS</span><strong id="httpsStatus">Checking...</strong></div>
+            <div class="status-row"><span>CSP</span><strong id="cspStatus">Checking...</strong></div>
+            <div class="status-row"><span>XSS Guards</span><strong>Active</strong></div>
+            <div class="status-row"><span>Architecture</span><strong>Static Secure</strong></div>
+          </div>
+        </article>
+
+        <article class="feature-card glass architecture-card">
+          <h3>Interactive Architecture SVG Mock</h3>
+          <p class="feature-text">Click a node to inspect how this static enterprise portfolio is composed.</p>
+          <svg id="architectureSvg" viewBox="0 0 520 260" role="img" aria-label="Architecture diagram">
+            <line x1="80" y1="70" x2="180" y2="70" class="arch-line"></line>
+            <line x1="180" y1="70" x2="280" y2="70" class="arch-line"></line>
+            <line x1="280" y1="70" x2="380" y2="70" class="arch-line"></line>
+            <line x1="180" y1="70" x2="180" y2="170" class="arch-line"></line>
+            <line x1="280" y1="70" x2="280" y2="170" class="arch-line"></line>
+            <line x1="380" y1="70" x2="380" y2="170" class="arch-line"></line>
+
+            <circle cx="80" cy="70" r="20" class="arch-node" data-node="client"></circle>
+            <circle cx="180" cy="70" r="20" class="arch-node" data-node="ui"></circle>
+            <circle cx="280" cy="70" r="20" class="arch-node" data-node="logic"></circle>
+            <circle cx="380" cy="70" r="20" class="arch-node" data-node="security"></circle>
+            <circle cx="180" cy="170" r="20" class="arch-node" data-node="assistant"></circle>
+            <circle cx="280" cy="170" r="20" class="arch-node" data-node="terminal"></circle>
+            <circle cx="380" cy="170" r="20" class="arch-node" data-node="deploy"></circle>
+
+            <text x="62" y="108">Client</text>
+            <text x="167" y="108">UI</text>
+            <text x="265" y="108">Logic</text>
+            <text x="361" y="108">Secure</text>
+            <text x="148" y="208">AI</text>
+            <text x="246" y="208">CLI</text>
+            <text x="348" y="208">Deploy</text>
+          </svg>
+          <p id="architectureInfo" class="mono">Select a node to inspect implementation details.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="workflow" class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow mono">Smart Hiring Workflow</p>
+        <h2>From Idea to Production</h2>
+      </div>
+      <div class="workflow-grid">
+        <article class="workflow-step glass">
+          <span class="step-index mono">01</span>
+          <h3>Discovery Call</h3>
+          <p>Define business goals, constraints, and target architecture.</p>
+        </article>
+        <article class="workflow-step glass">
+          <span class="step-index mono">02</span>
+          <h3>Technical Scope</h3>
+          <p>Structure feature map, timeline, and quality/security standards.</p>
+        </article>
+        <article class="workflow-step glass">
+          <span class="step-index mono">03</span>
+          <h3>Design + Build</h3>
+          <p>Implement a premium user experience with enterprise-grade code quality.</p>
+        </article>
+        <article class="workflow-step glass">
+          <span class="step-index mono">04</span>
+          <h3>Launch + Optimize</h3>
+          <p>Deploy and continuously tune for performance, reliability, and growth.</p>
+        </article>
+      </div>
+      <a class="primary-btn workflow-cta" href="https://wa.me/218915166502?text=مرحباً%20يوسف،%20أرغب%20في%20بدء%20مشروع%20جديد%20وأحتاج%20إلى%20خطة%20تنفيذ%20احترافية." target="_blank" rel="noopener noreferrer">Start Project Brief</a>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow mono">Contact</p>
+        <h2>Let’s Build a Secure Digital Product</h2>
+      </div>
+      <div class="contact-grid">
+        <article class="contact-card glass">
+          <h3>Email</h3>
+          <a href="https://mail.google.com/mail/?view=cm&amp;to=elseadyosef56@gmail.com" target="_blank" rel="noopener noreferrer">elseadyosef56@gmail.com</a>
+          <button class="copy-btn" type="button" data-copy="elseadyosef56@gmail.com">Copy Email</button>
+        </article>
+        <article class="contact-card glass">
+          <h3>WhatsApp</h3>
+          <a href="https://wa.me/218915166502" target="_blank" rel="noopener noreferrer">0915166502</a>
+          <button class="copy-btn" type="button" data-copy="0915166502">Copy Phone</button>
+        </article>
+        <article class="contact-card glass">
+          <h3>Location</h3>
+          <p>Tripoli, Libya</p>
+          <span class="mono">Available for remote and local projects</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer mono">
+    <p>&copy; <span id="yearNow"></span> Yosef Elsead. Secure static architecture. All rights reserved.</p>
+    <p>Hidden cyber mode available via keyboard shortcut.</p>
+  </footer>
+
+  <div id="terminalMode" class="terminal-overlay" aria-hidden="true">
+    <div class="terminal-window" role="dialog" aria-modal="true" aria-labelledby="terminalTitle">
+      <div class="terminal-topbar">
+        <h2 id="terminalTitle" class="mono">Cyber Terminal Interface</h2>
+        <button id="closeTerminal" class="terminal-close" type="button" aria-label="Close terminal">Close</button>
+      </div>
+      <div id="terminalOutput" class="terminal-output mono" aria-live="polite"></div>
+      <form id="terminalForm" class="terminal-form" autocomplete="off">
+        <label for="terminalInput" class="mono">$</label>
+        <input id="terminalInput" type="text" spellcheck="false" maxlength="120" placeholder="type help">
+      </form>
+    </div>
+  </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
